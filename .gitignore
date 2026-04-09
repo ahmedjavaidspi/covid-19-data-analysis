@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+env/
+venv/
+ENV/
+
+# Data
+# data/*.csv  # Uncomment if data files are too large for GitHub
+
+# OS
+.DS_Store
+Thumbs.db
